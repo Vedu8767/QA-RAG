@@ -1,0 +1,9 @@
+streamlit
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
+tqdm
+python-dotenv
+google-generativeai
+
